@@ -1,0 +1,4 @@
+gst_rtk_dmaheap_allocator_new
+gst_rtk_dmaheap_buffer_pool_new
+gst_rtk_dmaheap_type_from_string
+gst_rtk_dmaheap_type_to_string

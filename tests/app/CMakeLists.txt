@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.19)
+project(smoke C)
+add_executable(smoke main.c)
+include(../../WebOSGstOmxFix.cmake)
+webos_gst_omx_fix(smoke)
+install(TARGETS smoke DESTINATION bin)

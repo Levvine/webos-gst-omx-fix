@@ -1,0 +1,18 @@
+--- a/omx/gstomxaudiodec.c
++++ b/omx/gstomxaudiodec.c
+@@ -3136,7 +3136,6 @@
+     if (a++ > 50) {
+       GST_DEBUG_OBJECT (self, "drop all");
+       gst_audio_decoder_finish_frame (decoder, NULL, -1);
+-      gst_object_unref (inbuf);
+ 
+       return GST_FLOW_OK;
+     }
+@@ -3872,7 +3871,6 @@
+   {
+     GST_DEBUG_OBJECT (self, "drop frame for direct media");
+     gst_audio_decoder_finish_frame (decoder, NULL, -1);
+-    gst_object_unref (inbuf);
+ 
+     return GST_FLOW_OK;
+   }

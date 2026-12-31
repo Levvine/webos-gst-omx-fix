@@ -1,0 +1,2 @@
+gst_dvo_buffer_get_decoder_info
+gst_dvo_buffer_set_fill_time

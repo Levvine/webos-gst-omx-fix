@@ -1,0 +1,5 @@
+*
+!build-tools/
+!patches/
+!target.conf
+!tests/
